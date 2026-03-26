@@ -1,0 +1,62 @@
+opencollection: 1.0.0
+info:
+  name: "RegressionWS"
+  type: workspace
+
+collections:
+  - name: "Collec1"
+    path: "collections/Collec1"
+  - name: "Collec2"
+    path: "collections/Collec2"
+  - name: "regCollection"
+    path: "E:/BrunoCollections/folder!/regCollection"
+  - name: "aas"
+    path: "E:/BrunoCollections/aas"
+  - name: "Swagger Petstore - OpenAPI 3.0"
+    path: "collections/Swagger Petstore - OpenAPI 3.0"
+  - name: "Test API Collection v5"
+    path: "collections/Test API Collection v5"
+  - name: "Test API Collection v5 - 1"
+    path: "collections/Test API Collection v5 - 1"
+  - name: "AutoSave"
+    path: "collections/AutoSave"
+  - name: "Untitled Collection"
+    path: "collections/Untitled Collection"
+  - name: "BruCollection"
+    path: "collections/BruCollection"
+  - name: "CollectuionFolder"
+    path: "collections/CollectuionFolder"
+  - name: "bulkCollection"
+    path: "collections/bulkCollection"
+  - name: "YAMLcollection"
+    path: "collections/YAMLcollection"
+  - name: "PM"
+    path: "collections/PM"
+  - name: "qwerty"
+    path: "collections/qwerty"
+  - name: "PM - 1"
+    path: "collections/PM - 1"
+  - name: "keycloak-authorization_code"
+    path: "E:/BrunoLocal/bruno/packages/bruno-tests/keycloak-authorization_code"
+  - name: "keycloak-client-credentials"
+    path: "E:/BrunoLocal/bruno/packages/bruno-tests/keycloak-client-credentials"
+  - name: "keycloak-password-credentials"
+    path: "E:/BrunoLocal/bruno/packages/bruno-tests/keycloak-password-credentials"
+  - name: "newest"
+    path: "collections/newest"
+  - name: "opeanpi-sync"
+    path: "collections/opeanpi-sync"
+  - name: "last-collection"
+    path: "collections/last-collection"
+  - name: "yamlCollectionSpace"
+    path: "collections/yamlCollectionSpace"
+  - name: "forPostman"
+    path: "collections/forPostman"
+  - name: "file"
+    path: "collections/file"
+
+specs:
+
+docs: ''
+
+activeEnvironmentUid: ujjdig000000000000000
